@@ -1,7 +1,7 @@
-## 1 (ex 회원가입)
+## 
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | / | 설명
+GET | /mindmap | 마인드맵 리스트 조회
 
 ### req Header
 ```
@@ -14,12 +14,12 @@ NONE
 
 - - - 
 ### res Body
-**현재 들리는 소리 정보 가져오기 성공**
+**마인드맵 리스트 가져오기 성공**
 ```
 {
     "status": 200,
     "success": true,
-    "message": "현재 소리 정보 가져오기 성공",
+    "message": "마인드맵 리스트 가져오기 성공",
     "data": [
         {
             "soundIdx": 88,
@@ -30,13 +30,12 @@ NONE
     ]
 }
 ```
-**현재 들리는 소리 정보 가져오기 실패**
-* 컴퓨터에서 소리를 안듣고 있다면 = 5초 안에 저장된 소리가 없음
+**마인드맵 리스트 가져오기 실패**
 ```
 {
     "status": 400,
     "success": false,
-    "message": "현재 소리 정보가 없습니다."
+    "message": "마인드맵 리스트가 없습니다."
 }
 ```
 **INTERNAL SERVER ERROR**
