@@ -1,7 +1,7 @@
 
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | /keyword/:mindmapIdx | 마인드맵 상세 조회
+GET | /keyword/:mindmapIdx | 키워드 추가
 
 ### req Header
 ```
