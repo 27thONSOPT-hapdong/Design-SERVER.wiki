@@ -1,7 +1,9 @@
 
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | /keyword/:mindmapIdx | 키워드 추가
+POST | /keyword/:mindmapIdx | 키워드 추가
+
+> 더미데이터로 서버 내부적으로 INSERT 하겠습니다 ! ! 
 
 ### req Header
 ```
