@@ -5,7 +5,7 @@ Welcome to the Design-SERVER wiki!
 📎 BASE URL : 52.79.90.119:3000/
 
 
-* [[GET] 1 (ex 회원가입)](https://github.com/27thONSOPT-hapdong/Design-SERVER/wiki/%5BGET%5D-1-(ex-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85))
+* [[GET] 마인드맵 리스트 조회](https://github.com/27thONSOPT-hapdong/Design-SERVER/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 * [[GET] 2]()
 * [[GET] 3]()
 * [[GET] 4]()
