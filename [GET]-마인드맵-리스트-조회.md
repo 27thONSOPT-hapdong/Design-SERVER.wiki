@@ -22,10 +22,20 @@ NONE
     "message": "마인드맵 리스트 가져오기 성공",
     "data": [
         {
-            "soundIdx": 88,
-            "class": "motor",
-            "eventdate": "2020-08-17T02:10:35.000Z",
-            "sound_userIdx": 1
+            "MindmapId": 1,
+            "title": "SOPT 솝커톤 아이디에이션",
+            "start_date": "2020-11-21"
+            
+        },
+        {
+            "MindmapId": 2,
+            "title": "인적자원관리 과제 아이디에이션",
+            "start_date": "2020-05-09"
+        },
+        {
+            "MindmapId": 3,
+            "title": "Logistar Summit Forum",
+            "start_date": "2020-06-15"  
         }
     ]
 }
