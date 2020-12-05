@@ -5,7 +5,9 @@ GET | /mindmap | 마인드맵 리스트 조회
 
 ### req Header
 ```
-NONE
+{
+    "Content-Type": "application/json"
+}
 ```
 ### req Body
 ```
