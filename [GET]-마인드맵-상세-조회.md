@@ -24,27 +24,28 @@ NONE
     "message": "마인드맵 하나 조회 성공입니다",
     "data": [
         {
-            "soundIdx": 88,
-            "class": "motor",
-            "eventdate": "2020-08-17T02:10:35.000Z",
-            "sound_userIdx": 1
+            "title": "SOPT 솝커톤 아이디에이션",
+            "start_date": "2020-11-01",
+            "end_date": "2021-11-09"
+            "contents": "2020년 11월 1일부터 2021년 11월 9일까지 진행되는 프로젝트 아이디에이션 진행중"
         }
     ]
 }
 ```
-**현재 들리는 소리 정보 가져오기 실패**
-* 컴퓨터에서 소리를 안듣고 있다면 = 5초 안에 저장된 소리가 없음
+**데이터 누락**
+
 ```
 {
     "status": 400,
     "success": false,
-    "message": "현재 소리 정보가 없습니다."
+    "message": "필요한 데이터가 없습니다."
 }
 ```
 **INTERNAL SERVER ERROR**
 ```
 {
     "status": 500,
+    "success": false,
     "message": "서버 내부 에러"
 }
 ```
