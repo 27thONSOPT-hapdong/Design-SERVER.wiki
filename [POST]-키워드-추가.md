@@ -23,12 +23,10 @@ NONE
 {
     "status": 200,
     "success": true,
-    "message": "키워드 추가 성공입니다.",
-    "data": [
-        {
-            "word": "STORM",
-        }
-    ]
+    "message": "키워드 추가 성공입니다",
+    "data": {
+        "word": "Memory"
+    }
 }
 ```
 **데이터 누락**
