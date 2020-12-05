@@ -24,10 +24,15 @@ NONE
     "message": "마인드맵 하나 조회 성공입니다",
     "data": [
         {
-            "title": "SOPT 솝커톤 아이디에이션",
-            "start_date": "2020-11-01",
-            "end_date": "2021-11-09"
-            "contents": "2020년 11월 1일부터 2021년 11월 9일까지 진행되는 프로젝트 아이디에이션 진행중"
+            "title": "Logistar Summit Forum",
+            "start_date": "2020-06-15T00:00:00.000Z",
+            "end_date": "2020-06-21T00:00:00.000Z",
+            "contents": "2020년 1일 15일부터 2021년 6월 28일까지 진행되는 프로젝트 아이디에이션 진행중",
+            "hasKeyword": [
+                {
+                    "keywordCount": 3
+                }
+            ]
         }
     ]
 }
