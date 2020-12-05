@@ -1,11 +1,11 @@
 ## 1 (ex 회원가입)
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | / | 현재 들리는 소리 정보 요청
+GET | / | 설명
 
 ### req Header
 ```
-accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4DtmJwiLCJpYXQiOjE1OTcxMTEzNDMsImV4cCI6MTU5NzExNDk0MywiaXNzIjoiZHVrc3VuZyJ9.VE1M6XqCZyrXZry9GWrvmuiMHfSK6BM9iizEkJ3nzoc"
+NONE
 ```
 ### req Body
 ```
