@@ -16,12 +16,12 @@ NONE
 
 - - - 
 ### res Body
-**현재 들리는 소리 정보 가져오기 성공**
+**마인드맵 하나 조회 성공**
 ```
 {
     "status": 200,
     "success": true,
-    "message": "현재 소리 정보 가져오기 성공",
+    "message": "마인드맵 하나 조회 성공입니다",
     "data": [
         {
             "soundIdx": 88,
