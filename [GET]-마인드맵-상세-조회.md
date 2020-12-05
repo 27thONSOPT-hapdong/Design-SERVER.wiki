@@ -1,4 +1,4 @@
-## 1 (ex 회원가입)
+
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
 GET | /mindmap/:mindmapIdx | 마인드맵 상세 조회
